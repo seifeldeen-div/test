@@ -12,4 +12,4 @@ jobs:
       - name: "ensure file transfering"
         run: ls
       - name: "Login"
-        run: docker login --username ${{USERNAME}} --password ${{PASSWORD}}
+        run: docker login --username ${{secrets.USERNAME}} --password ${{secrets.PASSWORD}}
