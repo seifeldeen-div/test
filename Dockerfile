@@ -1,7 +1,5 @@
 FROM nginx:alpine
 
-COPY . /usr/share/nginx/html
-
-CMD ["echo","Running Cpntaienr Output"]
+COPY index.html /usr/share/nginx/html/index.html
 
 EXPOSE 80
