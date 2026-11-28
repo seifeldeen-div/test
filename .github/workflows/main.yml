@@ -14,6 +14,6 @@ jobs:
       - name: "Login"
         run: docker login --username ${{secrets.USERNAME}} --password ${{secrets.PASSWORD}}
       - name: "building docker image"
-        run: docker build -t ${{secrets.USERNAME}}/DockerImage .
+        run: docker build -t ${{secrets.USERNAME}}/dockerimage .
       - name: "push => image"
-        run: docker push ${{secrets.USERNAME}}/DockerImage
+        run: docker push ${{secrets.USERNAME}}/dockerimage
