@@ -3,19 +3,13 @@ on:
     branches:
       - main
 
-
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: "printing path"
-        run: pwd
-      - name: "printing files before"
+      - uses: actions/cheackout@v3
+      - name: "ensure file transfering"
         run: ls
-
-      - uses: actions/checkout@v3
-
-      - name: "printing files after"
-        run: ls
-
+      - name: "Login"
+        run: docker login --username ${{USERNAME}} --password ${{PASSWORD}}
