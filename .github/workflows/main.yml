@@ -12,5 +12,5 @@ jobs:
       - name: "printing path"
         run: pwd
       - name: "printing name"
-        echo: seif
+        run: echo seif
 
