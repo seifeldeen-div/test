@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/cheackout@v3
+      - uses: actions/checkout@v3
       - name: "ensure file transfering"
         run: ls
       - name: "Login"
